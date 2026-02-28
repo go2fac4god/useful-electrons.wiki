@@ -14,31 +14,28 @@ Uses **OBS on Windows**, with an **RTSP network camera (audio from Aux 6 on the 
 	* [ ] Camera On (FoMako, PTZ camera, silver)
 * [[FAC Troubleshooting Equipment|Troubleshooting]]
 
-### 🎛️ Audio & Video Check (OBS)
-![[OBS_Studio_Logo.svg 1.png]]
+### Audio & Video Check (OBS)
+<img width="128" height="128" alt="com obsproject Studio" src="https://github.com/user-attachments/assets/f9e86bae-2527-47af-8475-2d090123052d" />
+
 * [ ] Open **OBS Studio**
 	* [ ] Scene: *Main with Logo*
 	* [ ] Verify video shows
+* [ ] Levels move during mic/sound test. The green volume bar moves when people are talking or playing.
 
+### Stream & Record Settings in OBS
+This is not usually required.
 
-  * [ ] Levels move during mic/sound test.
-  * [ ] Audio sync offset adjusted if needed.
-* [ ] Preview **scene transitions** (Intro → Service → Sermon → Outro).
-
-### 🖥️ Stream & Record Settings in OBS
-This might not be required.
-
-* [ ] Verify **[Facebook Livestream key](https://www.facebook.com/live/producer/959065029783894/)** is current in OBS.
 * [ ] Confirm **Stream Destination:** Facebook Live (Settings → Stream).
+* [ ] Verify **[Facebook Livestream key](https://www.facebook.com/live/producer/959065029783894/)** is current in OBS.
 
-### 🎚️ Final Sound Check
-
+### Final Sound Check
 * [ ] Pastor’s voice sounds ok: mic active, volume slider, gain reasonable.
 * [ ] Check livestream preview on [Facebook Live](https://www.facebook.com/live/producer/959065029783894/)
 
 
 ## 🎬 During Service
 <img width="394" height="385" alt="obs-record-stream-buttons" src="https://github.com/user-attachments/assets/a6ce5aec-8920-42b3-94ed-88104fee3f41" />
+<img width="128" height="128" alt="com obsproject Studio" src="https://github.com/user-attachments/assets/f9e86bae-2527-47af-8475-2d090123052d" />
 
 ### OBS Stream and Record
 * [ ] Start Recording
@@ -47,34 +44,22 @@ This might not be required.
 
 ## 💾 Post-Service Tasks
 
-### 🛠️ File Management
-
-* [ ] Stop **stream**, then **stop recording**.
-* [ ] Confirm video file saved correctly (play briefly).
-* [ ] Rename file:
-
-  * Full: `YYYY-MM-DD_FullService.mkv`
-  * Sermon: `YYYY-MM-DD_Sermon.mkv` (after edit)
+* [ ] Stop Stream
+* [ ] Stop Recording
 
 ### 🎞️ Editing in Kdenlive
 
 * [ ] Import full recording into **Kdenlive**.
 * [ ] Trim sermon start/end based on notes.
-* [ ] Add title card, scripture overlay, and fade transitions.
 * [ ] Export:
 
   * Full Service → `MP4 1080p30`
   * Sermon Only → `MP4 1080p30`
-* [ ] Verify audio and video sync in exported files.
+* [ ] Spot-check a few sections, by watching the output to verify that it works.
 
 ---
 
 ## 🌐 Upload & Archive
-
-### 📡 Facebook Live
-
-* [ ] Verify livestream archived automatically.
-* [ ] Add description, tags, and timestamp comments if desired.
 
 ### 📺 YouTube Uploads
 
@@ -85,9 +70,4 @@ This might not be required.
 * [ ] Upload **Sermon Only** to “Sermons” playlist.
 
   * [ ] Add title: `<Sermon Title> – <Date>`
-  * [ ] Add thumbnail and end screen.
 * [ ] Set both videos to **Public** and verify playback quality.
-
----
-
-
