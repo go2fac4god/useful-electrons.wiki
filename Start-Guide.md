@@ -7,7 +7,7 @@ Uses **OBS on Windows**, with an **RTSP network camera (audio from Aux 6 on the 
 
 ### 🔌 Hardware & Network
 
-* [ ] Turn on [[FAC equipment turn on checklist|equipment]].
+* [ ] Turn on [[equipment|FAC equipment turn on checklist]].
 	* [ ] Main Power Switch inside sound booth, Furman box
 	* [ ] Power Strips on stage, 2x
 	* [ ] Main Speakers, inside Pastor's office
