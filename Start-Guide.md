@@ -11,7 +11,6 @@ Uses **OBS on Windows**, with an **RTSP network camera (audio from Aux 6 on the 
 	* [ ] Main Power Switch inside sound booth, Furman box
 	* [ ] Power Strips on stage, 2x
 	* [ ] Main Speakers, inside Pastor's office
-	* [ ] Camera On (FoMako, PTZ camera, silver)
 * [[FAC Troubleshooting Equipment|Troubleshooting]]
 
 ### Audio & Video Check (OBS)
@@ -46,6 +45,12 @@ This is not usually required.
 
 * [ ] Stop Stream
 * [ ] Stop Recording
+
+### Power Off
+* [ ] Turn off [[equipment|FAC equipment turn on checklist]].
+	* [ ] Main Speakers, inside Pastor's office
+	* [ ] Power Strips on stage, 2x
+	* [ ] Main Power Switch inside sound booth, Furman box
 
 ### 🎞️ Editing in Kdenlive
 
