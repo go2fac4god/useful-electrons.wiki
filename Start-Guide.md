@@ -19,7 +19,7 @@ Uses **OBS on Windows**, with an **RTSP network camera (audio from Aux 6 on the 
 * [ ] Open **OBS Studio**
 	* [ ] Scene: *Main with Logo*
 	* [ ] Verify video shows
-* [ ] Levels move during mic/sound test. The green volume bar moves when people are talking or playing.
+* Levels should move during mic/sound test. The green volume bar moves when people are talking or playing.
 
 ### Stream & Record Settings in OBS
 This is not usually required.
