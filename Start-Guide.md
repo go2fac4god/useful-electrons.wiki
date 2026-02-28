@@ -52,27 +52,6 @@ This is not usually required.
 	* [ ] Power Strips on stage, 2x
 	* [ ] Main Power Switch inside sound booth, Furman box
 
-### 🎞️ Editing in Kdenlive
-
-* [ ] Import full recording into **Kdenlive**.
-* [ ] Trim sermon start/end based on notes.
-* [ ] Export:
-
-  * Full Service → `MP4 1080p30`
-  * Sermon Only → `MP4 1080p30`
-* [ ] Spot-check a few sections, by watching the output to verify that it works.
-
----
-
-## 🌐 Upload & Archive
-
-### 📺 YouTube Uploads
-
-* [ ] Upload **Full Service** to “Church Services” playlist.
-
-  * [ ] Add title: `Full Service – <Date>`
-  * [ ] Include description, scripture references, and hashtags.
-* [ ] Upload **Sermon Only** to “Sermons” playlist.
-
-  * [ ] Add title: `<Sermon Title> – <Date>`
-* [ ] Set both videos to **Public** and verify playback quality.
+### Additional
+* [[Edit Video in Kdenlive]]
+* [[YouTube Uploads]]
