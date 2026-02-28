@@ -1,4 +1,4 @@
-How to stream and record service at Faith Alliance Church, Goldsboro, NC.
+How to stream and record service at [Faith Alliance Church, Goldsboro, NC](https://www.go2fac.org/).
 Uses **OBS on Windows**, with an **RTSP network camera (audio from Aux 6 on the soundboard)**, **Kdenlive** for post-editing, **Facebook Live** streaming, and **YouTube uploads (full + sermon-only)**.
 
 ---
