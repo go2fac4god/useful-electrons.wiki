@@ -12,52 +12,38 @@ Uses **OBS on Windows**, with an **RTSP network camera (audio from Aux 6 on the 
 	* [ ] Power Strips on stage, 2x
 	* [ ] Main Speakers, inside Pastor's office
 	* [ ] Camera On (FoMako, PTZ camera, silver)
-* [ ] [[FAC Troubleshooting Equipment|Troubleshooting]]
+* [[FAC Troubleshooting Equipment|Troubleshooting]]
 
 ### 🎛️ Audio & Video Check (OBS)
 ![[OBS_Studio_Logo.svg 1.png]]
 * [ ] Open **OBS Studio**
 	* [ ] Scene: *Main with Logo*
 	* [ ] Verify video shows
-* [ ] 
-  * [ ] `Media Source → Input: rtsp://<camera-address>/stream`
-* [ ] Check **Audio Input Capture** for Aux 6 feed.
+
 
   * [ ] Levels move during mic/sound test.
   * [ ] Audio sync offset adjusted if needed.
 * [ ] Preview **scene transitions** (Intro → Service → Sermon → Outro).
 
-### 🖥️ Stream & Record Settings
+### 🖥️ Stream & Record Settings in OBS
+This might not be required.
 
-* [ ] Verify **Facebook Live stream key** is current (update weekly if needed).
+* [ ] Verify **[Facebook Livestream key](https://www.facebook.com/live/producer/959065029783894/)** is current in OBS.
 * [ ] Confirm **Stream Destination:** Facebook Live (Settings → Stream).
-* [ ] Confirm **Recording Path:** `C:\Church\Recordings\YYYY-MM-DD\`
-* [ ] Output → Recording Format: `MKV` (safer if OBS crashes).
-* [ ] Recording Quality: High Quality, Medium File Size.
-* [ ] Encoder: Hardware (if available).
 
 ### 🎚️ Final Sound Check
 
-* [ ] Pastor’s mic active and balanced with music.
-* [ ] Check livestream preview on **monitor speakers** or **phone**.
-* [ ] Silence notifications / disable Windows sounds.
+* [ ] Pastor’s voice sounds ok: mic active, volume slider, gain reasonable.
+* [ ] Check livestream preview on [Facebook Live](https://www.facebook.com/live/producer/959065029783894/)
 
----
 
 ## 🎬 During Service
+<img width="394" height="385" alt="obs-record-stream-buttons" src="https://github.com/user-attachments/assets/a6ce5aec-8920-42b3-94ed-88104fee3f41" />
 
-* [ ] Start **recording first**, then **start streaming**.
-* [ ] Watch OBS **CPU usage (<50%)** and **Dropped Frames (<1%)**.
-* [ ] Monitor **audio meters** throughout the service.
-* [ ] Switch scenes appropriately:
-
-  * [ ] Opening slide or intro loop.
-  * [ ] Worship (wide camera).
-  * [ ] Sermon (tight on pulpit).
-  * [ ] Closing announcements / outro slide.
-* [ ] Make a **note of sermon start/end times** for later trimming.
-
----
+### OBS Stream and Record
+* [ ] Start Recording
+* [ ] Start Streaming
+* Monitor **audio meters** throughout the service.
 
 ## 💾 Post-Service Tasks
 
@@ -102,20 +88,6 @@ Uses **OBS on Windows**, with an **RTSP network camera (audio from Aux 6 on the 
   * [ ] Add thumbnail and end screen.
 * [ ] Set both videos to **Public** and verify playback quality.
 
-### 🗂️ Archival
-
-* [ ] Copy original MKV + project files to backup drive or NAS.
-* [ ] Optional: Convert MKV to MP4 for long-term storage (`OBS → Remux`).
-* [ ] Update **video log spreadsheet** (date, preacher, message title, links).
-
 ---
 
-## 🧰 Troubleshooting Quick Notes
 
-| Issue                 | Possible Cause                  | Quick Fix                                |
-| --------------------- | ------------------------------- | ---------------------------------------- |
-| No video in OBS       | RTSP URL typo or camera offline | Check camera IP / reboot camera          |
-| No audio              | Aux 6 muted or wrong input      | Verify soundboard routing / input device |
-| Lag or stutter        | Network congestion              | Lower bitrate or use wired connection    |
-| Desynced audio        | Network delay                   | Add sync offset in OBS (Audio settings)  |
-| Facebook stream drops | Key expired or poor connection  | Refresh stream key / restart OBS         |
